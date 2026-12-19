@@ -1,4 +1,4 @@
-# ☁️ Lab 02: Provisionamento EC2, IAM, Acesso Seguro (SSM/SSH) e Push para Amazon ECR
+# ☁️ Lab 01: Provisionamento EC2, IAM, Acesso Seguro (SSM/SSH) e Push para Amazon ECR
 
 ## 🎯 Objetivo
 Configurar um ambiente local de desenvolvimento (VM Ubuntu) integrado à AWS, provisionar uma instância EC2 (`bia-dev`) via linha de comando, validar conexões administrativas via **AWS Systems Manager (SSM)** e **SSH**, realizar o build de uma aplicação containerizada com **Docker** e enviar a imagem para o **Amazon ECR**.
