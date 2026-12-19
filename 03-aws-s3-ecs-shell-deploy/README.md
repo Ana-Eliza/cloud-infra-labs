@@ -33,6 +33,11 @@ Desacoplar a arquitetura da aplicação **BIA**, configurando a entrega dos arqu
 
 ---
 
+### 5. Arquitetura
+<img width="917" height="190" alt="arquitetura" src="https://github.com/user-attachments/assets/a468ece3-58ef-471c-962d-07c1463bc04f" />
+
+---
+
 ## 💡 Principais Aprendizados (Arquitetura e DevOps)
 * **Arquitetura Desacoplada:** Servir arquivos estáticos direto do **Amazon S3** reduz a carga computacional e os custos dos containers no **ECS**, que passam a processar exclusivamente requisições de API.
 * **Automação Reproduzível:** Dividir o deploy em funções Shell (`build` e `envio_s3`) evita erros manuais de configuração de variáveis de ambiente (`VITE_API_URL`) entre ambientes distintos.
