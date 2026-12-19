@@ -48,3 +48,9 @@ Configurar um ambiente local de desenvolvimento (VM Ubuntu) integrado à AWS, pr
 * **Menor Privilégio e Roles:** Uso de *IAM Instance Profiles* evita armazenar chaves de acesso (`Access Key`/`Secret Key`) dentro de servidores EC2.
 * **Hardening de Acesso:** O **AWS SSM Session Manager** elimina a exposição da porta `22` (SSH) na internet e centraliza a auditoria de sessões via IAM.
 * **Fluxo de Containers:** Integração ponta a ponta entre build local com Docker e armazenamento seguro de imagens no ECR para futuros deploys em ECS.
+
+<img width="1358" height="619" alt="03-docker-push-ecr" src="https://github.com/user-attachments/assets/b7c2fb38-eb7b-4445-bc9e-36f2bd7763cd" />
+<img width="1378" height="610" alt="02-IAM-politicas-role" src="https://github.com/user-attachments/assets/0bb836b8-0d33-47f9-95ad-329754596c06" />
+<img width="1271" height="467" alt="01-autenticacao-IAM" src="https://github.com/user-attachments/assets/3c0cc37c-2eee-4da4-89ff-b271d3965906" />
+<img width="1363" height="460" alt="00-conexao-ssm" src="https://github.com/user-attachments/assets/30d9d6f8-58d4-47fc-a4b3-1673b87efd27" />
+
