@@ -43,7 +43,10 @@ Desacoplar a arquitetura da aplicação **BIA**, configurando a entrega dos arqu
 ## 📸 Evidências de Execução
 > *(Cole ou arraste aqui os prints dos scripts no VS Code, da execução do `./deploy.sh` no terminal, dos objetos no bucket S3 e da aplicação rodando no navegador)*
 
-<img width="1358" height="724" alt="04-validacao-" src="https://github.com/user-attachments/assets/e2b2f78c-68f6-4599-81db-3c40c26835fb" />
-<img width="1159" height="643" alt="03-sync-S3" src="https://github.com/user-attachments/assets/a420f619-1f10-46ab-8cdb-c08598a7d184" />
-<img width="963" height="450" alt="02-build-shellscript-bia" src="https://github.com/user-attachments/assets/763be97c-383a-4305-8418-0dca48fb3cd3" />
 <img width="896" height="254" alt="01-criacao-bucket" src="https://github.com/user-attachments/assets/6bf063e5-7a02-4f79-8179-75dbbf32156c" />
+<img width="963" height="450" alt="02-build-shellscript-bia" src="https://github.com/user-attachments/assets/763be97c-383a-4305-8418-0dca48fb3cd3" />
+<img width="1159" height="643" alt="03-sync-S3" src="https://github.com/user-attachments/assets/a420f619-1f10-46ab-8cdb-c08598a7d184" />
+<img width="1358" height="724" alt="04-validacao-" src="https://github.com/user-attachments/assets/e2b2f78c-68f6-4599-81db-3c40c26835fb" />
+<img width="1872" height="941" alt="05-Pasta assets evidencia site esta sendo entregue pelo S3" src="https://github.com/user-attachments/assets/601a1cc0-0d2a-4368-bae2-0036d951d8d8" />
+
+
